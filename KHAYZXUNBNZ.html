@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090b16">
+<title>KHAYZXUNBNZ</title>
+<style>
+:root{--red:#ff315b;--blue:#398cff;--ink:#090b16;--panel:#11172a;--muted:#aab5ce}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 10% 10%,#481329 0,transparent 32%),radial-gradient(circle at 90% 20%,#102e65 0,transparent 35%),var(--ink);color:#f7f8ff;font-family:Arial,sans-serif}
+header{padding:16px 5%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff20;background:#090b16dd;position:sticky;top:0;z-index:3;backdrop-filter:blur(12px)}
+.brand{font-weight:1000;letter-spacing:2px;font-size:22px;text-shadow:0 0 18px #ff315b88}.brand span{color:var(--blue)}
+main{width:min(850px,92%);margin:25px auto 50px}.hero{text-align:center;padding:26px 8px}.eyebrow{font-size:11px;letter-spacing:3px;color:#9fc4ff;font-weight:bold}
+h1{font-size:clamp(32px,8vw,55px);margin:12px 0;background:linear-gradient(90deg,#ff315b,#fff,#398cff);background-clip:text;color:transparent}
+p{line-height:1.6}.muted,.note{color:var(--muted)}.note{font-size:12px;line-height:1.55}
+.card{background:#11172aeF;border:1px solid #ffffff20;border-radius:20px;padding:20px;margin:16px 0;box-shadow:0 15px 45px #0006}
+.card h2{font-size:18px;margin:0 0 14px}.ticker{overflow:hidden;white-space:nowrap;background:#0c1b36;border:1px solid #398cff77;border-radius:12px;padding:12px;margin:10px 0 18px}.ticker span{display:inline-block;padding-left:100%;animation:marquee 19s linear infinite}@keyframes marquee{to{transform:translateX(-100%)}}
+label{display:block;margin:14px 0 7px;font-size:13px;color:#dce6ff}input,textarea{width:100%;padding:13px;border-radius:11px;border:1px solid #35415f;background:#080e1d;color:white;font:inherit;outline:none}input:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #398cff22}textarea{min-height:85px;resize:vertical}
+.choices{display:grid;grid-template-columns:1fr 1fr;gap:10px}.choice{border:1px solid #ffffff28;background:#ffffff08;border-radius:13px;padding:13px;display:flex;align-items:center;gap:9px}.choice input{width:auto;accent-color:var(--blue);margin:0}
+button,.button{border:0;border-radius:12px;padding:13px 17px;font-weight:bold;color:#fff;background:linear-gradient(100deg,#d91f4b,#246ce5);cursor:pointer;text-decoration:none;display:inline-flex;justify-content:center;align-items:center;gap:8px}.full{width:100%;margin-top:15px}button:disabled{opacity:.5;cursor:not-allowed}
+.status{display:flex;align-items:center;gap:9px;font-size:13px}.dot{width:11px;height:11px;border-radius:50%;background:#ff315b;box-shadow:0 0 10px currentColor}.dot.yellow{background:#ffcb42}.dot.green{background:#28df91}
+.gate{position:fixed;inset:0;z-index:10;display:grid;place-items:center;padding:20px;background:radial-gradient(circle at 15% 20%,#481329,transparent 36%),radial-gradient(circle at 85% 80%,#102e65,transparent 40%),#050711}.gatebox{width:min(390px,100%);padding:27px;border:1px solid #ffffff35;border-radius:23px;background:#11172af5;text-align:center;box-shadow:0 0 55px #286bff30}.gatebox h2{font-size:20px}.pin{text-align:center;letter-spacing:9px;font-size:22px;font-weight:bold}.error{color:#ff8197;font-size:12px;min-height:17px;margin-top:8px}.hidden{display:none!important}
+.middle{background:linear-gradient(115deg,#32101f,#101c3a);border:1px solid #ff315b66;border-radius:18px;padding:18px;margin:20px 0}.middle h2{font-size:17px;margin:8px 0 12px}
+.loading{display:none;text-align:center;margin-top:15px;font-size:13px;color:#d9e5ff}.spinner{display:inline-block;width:16px;height:16px;border:2px solid #ffffff40;border-top-color:#60a8ff;border-radius:50%;animation:spin .7s linear infinite;vertical-align:middle;margin-right:8px}@keyframes spin{to{transform:rotate(360deg)}}
+.success{display:none;margin-top:14px;padding:13px;border:1px solid #28df9166;background:#0b2a23;border-radius:12px;color:#a9ffdb;font-size:13px}
+a{color:#83baff;overflow-wrap:anywhere}footer{text-align:center;color:#9aa5bc;font-size:12px;padding:20px}
+@media(max-width:560px){.choices{grid-template-columns:1fr}.card{padding:16px}header{padding:14px 4%}}
+</style>
+</head>
+<body>
+<div class="gate" id="gate">
+ <div class="gatebox">
+  <div class="eyebrow">KHAYZXUNBNZ • PRIVATE ACCESS</div>
+  <h2>Masukan Password Website</h2>
+  <p class="note">Masukkan password 6 digit untuk melanjutkan.</p>
+  <input id="firstPin" class="pin" type="password" inputmode="numeric" maxlength="6" autocomplete="off" placeholder="••••••">
+  <button class="full" id="unlockBtn">BUKA WEBSITE</button><div class="error" id="firstError"></div>
+ </div>
+</div>
+<header><div class="brand">KHAYZ<span>X</span>UNBNZ</div><span class="note">WHATSAPP APPEAL</span></header>
+<main>
+ <section class="hero"><div class="eyebrow">ACCOUNT REVIEW REQUEST</div><h1>KHAYZXUNBNZ</h1><p class="muted">Buat permohonan peninjauan akun WhatsApp dengan teks yang disusun otomatis berdasarkan informasi Anda.</p></section>
+ <div class="ticker"><span>✦ Ikuti Saluran Khayzssturr — https://whatsapp.com/channel/0029Vb9dl5L0AgW64hMfEX2A ✦</span></div>
+ <section class="card"><h2>Status Koneksi</h2><div class="status"><i class="dot" id="netDot"></i><b id="netText">Memperbarui Koneksi</b></div><p class="note">Status ini menunjukkan koneksi internet perangkat, bukan status server WhatsApp.</p></section>
+ <section class="middle">
+  <div class="eyebrow">VERIFIKASI FORMULIR</div><h2>Masukan Password Website</h2>
+  <input id="secondPin" class="pin" type="password" inputmode="numeric" maxlength="6" placeholder="••••••">
+  <button class="full" id="loadFormBtn">BUKA FORM PERMOHONAN</button><div class="error" id="secondError"></div>
+ </section>
+ <section class="card hidden" id="formCard">
+  <h2>Form Permohonan Banding</h2>
+  <label for="email">Email Anda :</label><input id="email" type="email" placeholder="nama@email.com" autocomplete="email">
+  <label for="phone">Nomor WhatsApp yang terkena Banz :</label><input id="phone" type="tel" placeholder="Contoh: +628123456789" autocomplete="tel">
+  <label>Jenis banz :</label>
+  <div class="choices">
+   <label class="choice"><input type="radio" name="banType" value="Kenon permanen"> Kenon permanen</label>
+   <label class="choice"><input type="radio" name="banType" value="Kenon sementara"> Kenon sementara</label>
+  </div>
+  <label for="detail">Keterangan tambahan (opsional)</label><textarea id="detail" placeholder="Jelaskan situasi akun Anda secara jujur..."></textarea>
+  <div class="status" style="margin-top:15px"><i class="dot" id="sendDot"></i><b id="sendText">Memeriksa koneksi...</b></div>
+  <button class="full" id="sendBtn">BUAT PERMOHONAN</button>
+  <div class="loading" id="loading"><i class="spinner"></i>Mohon Tunggu Dan Sabar, sedang menyiapkan permohonan...</div>
+  <div class="success" id="success">✓ Permohonan berhasil disiapkan. Teks sudah disalin jika izin clipboard tersedia. Lanjutkan pengiriman melalui halaman dukungan resmi WhatsApp.</div>
+  <p class="note">Website ini tidak dapat membuka blokir akun atau mengirim banding langsung ke sistem internal WhatsApp. Tombol akan membuat teks permohonan dan membuka kanal dukungan resmi; pengiriman baru dianggap terkirim setelah Anda mengirimkannya di sana.</p>
+ </section>
+ <section class="card"><h2>✦ Biodata Founder</h2>
+  <p>• <b>Tiktok Asli</b><br><a href="https://tiktok.com/@khayssstore.id" target="_blank" rel="noopener">tiktok.com/@khayssstore.id</a></p>
+  <p>• <b>Saluran WhatsApp</b><br><a href="https://whatsapp.com/channel/0029Vb9dl5L0AgW64hMfEX2A" target="_blank" rel="noopener">Buka Saluran WhatsApp</a></p>
+  <p>• <b>Nomor Asli</b><br>082374091977 [ 1 ]<br>088214149511 [2]</p>
+ </section>
+ <footer>— By Khayzssturr On Tiktok<br><br>Jam operasional: 02.00 – 00.00</footer>
+</main>
+<script>
+const PASS='201411';
+const $=id=>document.getElementById(id);
+function checkPass(input,error){if($(input).value===PASS){$(error).textContent='';return true}$(error).textContent='Password salah. Akses belum dibuka.';return false}
+$('unlockBtn').addEventListener('click',()=>{if(checkPass('firstPin','firstError'))$('gate').classList.add('hidden')});
+$('firstPin').addEventListener('keydown',e=>{if(e.key==='Enter')$('unlockBtn').click()});
+$('loadFormBtn').addEventListener('click',()=>{
+ if(!checkPass('secondPin','secondError'))return;
+ $('loadFormBtn').disabled=true;$('loadFormBtn').innerHTML='<i class="spinner"></i>Memuat formulir...';
+ setTimeout(()=>{$('formCard').classList.remove('hidden');$('loadFormBtn').disabled=false;$('loadFormBtn').textContent='FORMULIR BERHASIL DIMUAT';$('secondError').textContent='✓ Formulir Berhasil Didapatkan!';$('formCard').scrollIntoView({behavior:'smooth'});},1000);
+});
+$('secondPin').addEventListener('keydown',e=>{if(e.key==='Enter')$('loadFormBtn').click()});
+function net(){let ok=navigator.onLine;$('netDot').className='dot '+(ok?'green':'');$('netText').textContent=ok?'Koneksi Stabil':'Koneksi Gagal';$('sendDot').className='dot '+(ok?'green':'');$('sendText').textContent=ok?'Koneksi Stabil':'Koneksi Gagal'}
+addEventListener('online',net);addEventListener('offline',net);net();
+const openings=['Permisi Tim Dukungan WhatsApp,','Kepada Tim Dukungan WhatsApp,','Halo Tim WhatsApp, saya ingin mengajukan peninjauan akun.','Dengan hormat, saya menghubungi tim dukungan WhatsApp untuk meminta peninjauan.'];
+const bodies=['Saya berharap tim dapat memeriksa kembali pembatasan pada akun saya.','Saya memohon pemeriksaan ulang atas status akun saya dan alasan pembatasannya.','Mohon bantuan untuk meninjau akun saya kembali sesuai ketentuan layanan WhatsApp.','Saya ingin meminta peninjauan yang adil terhadap akun saya berdasarkan informasi berikut.'];
+const endings=['Terima kasih atas waktu dan bantuan yang diberikan.','Saya menghargai bantuan dan pertimbangan dari tim dukungan.','Terima kasih telah meluangkan waktu untuk memeriksa permohonan ini.'];
+function pick(a){return a[Math.floor(Math.random()*a.length)]}
+$('sendBtn').addEventListener('click',async()=>{
+ if(!navigator.onLine){alert('Maaf,Koneksi mu sedang Gagal mohon coba jangkau Lagi Nanti Saat sudah Berwarna Hijau');return}
+ const email=$('email').value.trim(),phone=$('phone').value.trim(),type=document.querySelector('input[name="banType"]:checked'),detail=$('detail').value.trim();
+ if(!email||!phone||!type){alert('Lengkapi email, nomor WhatsApp, dan jenis banz.');return}
+ if(!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)){alert('Format email belum benar.');return}
+ $('sendBtn').disabled=true;$('loading').style.display='block';$('success').style.display='none';
+ await new Promise(r=>setTimeout(r,1300));
+ const msg=`${pick(openings)}\n\nSaya pengguna WhatsApp dengan nomor ${phone} dan alamat email ${email}. Saya ingin mengajukan banding atas status akun saya yang terkena ${type.value.toLowerCase()}.\n\n${pick(bodies)}${detail?'\\n\\nKeterangan dari saya: '+detail:''}\n\nSaya memahami bahwa peninjauan dilakukan berdasarkan Ketentuan Layanan WhatsApp dan saya bersedia mengikuti ketentuan yang berlaku. ${pick(endings)}\n\nHormat saya,\n${phone}`;
+ let copied=false;try{await navigator.clipboard.writeText(msg);copied=true}catch(e){}
+ $('loading').style.display='none';$('sendBtn').disabled=false;$('success').style.display='block';
+ $('success').textContent=copied?'✓ Teks permohonan berhasil disiapkan dan disalin. Halaman dukungan resmi WhatsApp akan dibuka; tempelkan teks untuk mengirimkannya.':'✓ Teks permohonan berhasil disiapkan. Salin teks pada kotak berikut dan tempelkan di halaman dukungan resmi WhatsApp.';
+ let old=$('generated');if(old)old.remove();let box=document.createElement('textarea');box.id='generated';box.value=msg;box.style.marginTop='12px';box.setAttribute('aria-label','Teks permohonan banding');$('success').after(box);
+ window.open('https://www.whatsapp.com/contact/','_blank','noopener');
+});
+</script>
+</body></html>
